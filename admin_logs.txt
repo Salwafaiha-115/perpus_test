@@ -1,0 +1,8 @@
+2026-01-29 10:10:27 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-01-31 00:16:23 - Admin mengubah SEMUA buku menjadi status: dipinjam, stok: 1
+2026-01-31 08:02:28 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-02-02 08:44:03 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-02-03 08:24:44 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-02-04 10:37:20 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-02-04 10:39:55 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
+2026-02-04 11:19:28 - Admin mengubah SEMUA buku menjadi status: tersedia, stok: 1
